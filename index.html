@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XyKall - Portofolio & Komunitas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%235865F2' class='svg-icon' width='48' height='48'%3E%3Cpath d='M20.317 4.484a1.003 1.003 0 0 0-.825-.38l-1.44.431c-1.386-.913-2.983-1.54-4.752-1.842a.987.987 0 0 0-1.15.727c-.066.304-.132.61-.194.915-1.77-.302-3.368-.928-4.753-1.842a.987.987 0 0 0-1.15-.727c-.065-.305-.128-.61-.194-.915a1 1 0 0 0-1.15-.728c-.09.02-.178.044-.264.075l-1.44-.43a1 1 0 0 0-1.02.603c-2.08 4.7-2.08 9.94 0 14.64a1 1 0 0 0 .825.593l1.44-.432c1.405.933 3.03 1.57 4.82 1.86a1 1 0 0 0 1.15-.728c.065-.304.13-.61.194-.915 1.77.302 3.367.928 4.752 1.842a1 1 0 0 0 1.15.728c.065.304.13.61.193.915a1 1 0 0 0 1.15.728l1.44.431a1 1 0 0 0 .825-.593c2.08-4.7 2.08-9.94 0-14.64a1 1 0 0 0-.2-.213zM8.43 14.286c-1.105 0-2-1.01-2-2.25s.895-2.25 2-2.25c1.104 0 2 1.01 2 2.25s-.896 2.25-2 2.25zm7.14 0c-1.105 0-2-1.01-2-2.25s.895-2.25 2-2.25c1.104 0 2 1.01 2 2.25s-.896 2.25-2 2.25z'%3E%3C/path%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="#" class="logo">XyKall</a>
+            <ul class="nav-links">
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#websites">Proyek</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Light/Dark Mode">
+                <svg class="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+            <div class="menu-toggle" id="menuToggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section fade-in" id="hero">
+            <div class="hero-content">
+                <h1 class="slide-up">
+                    <span id="typing-text"></span><span class="cursor"></span>
+                </h1>
+                <p class="slide-up delay-1">Selamat datang di XyKall, tempat komunitas, teman, dan game berkumpul menjadi satu.</p>
+                <div class="hero-buttons slide-up delay-2">
+                    <button class="btn btn-primary">Gabung Komunitas</button>
+                    <a href="#websites" class="btn btn-secondary">Lihat Proyek Kami</a>
+                </div>
+            </div>
+            
+            <div class="showcase-container slide-in-right delay-3">
+                <div class="showcase-card"><img src="https://i.imgur.com/your-image-1.png" alt="Screenshot Website Sewa PC"><div class="card-label">Website Sewa PC</div></div>
+                <div class="showcase-card"><img src="https://i.imgur.com/your-image-2.png" alt="Screenshot Toko Online"><div class="card-label">Toko Online XyGame</div></div>
+                <div class="showcase-card"><img src="https://i.imgur.com/your-image-3.png" alt="Screenshot Proyek Lain"><div class="card-label">Proyek Lain</div></div>
+            </div>
+        </section>
+
+        <section class="device-status-section fade-in">
+            <div class="status-grid">
+                <div class="status-card" id="battery-card">
+                    <div class="status-icon" id="battery-icon-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12" y2="18"></line></svg>
+                    </div>
+                    <h4>Level Baterai</h4>
+                    <span class="status-value" id="battery-level">Membaca...</span>
+                </div>
+                <div class="status-card" id="charging-card">
+                    <div class="status-icon" id="charging-icon-container">
+                        <svg class="icon-charging" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        <svg class="icon-not-charging hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    </div>
+                    <h4>Status Pengisian</h4>
+                    <span class="status-value" id="charging-status">Membaca...</span>
+                </div>
+                <div class="status-card" id="network-card">
+                    <div class="status-icon" id="network-icon-container">
+                        <svg class="icon-online" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+                        <svg class="icon-offline hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="1" y1="1" x2="23" y2="23"></line><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path><path d="M10.71 5.05A16 16 0 0 1 22.58 9"></path><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+                    </div>
+                    <h4>Status Jaringan</h4>
+                    <span class="status-value" id="network-status">Membaca...</span>
+                </div>
+                <div class="status-card" id="ip-card">
+                    <div class="status-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </div>
+                    <h4>Alamat IP</h4>
+                    <span class="status-value" id="ip-address">Membaca...</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <h2 class="section-title slide-up">Fitur Unggulan</h2>
+            <div class="features-grid">
+                <div class="feature-item fade-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feature-icon"><path d="M12 2v10l-4 4-2-2-4 4"></path><path d="M21 12.79A9 9 0 1 1 11.21 3L21 3z"></path></svg><h3>Desain Modern</h3><p>Antarmuka yang bersih dan modern dengan inspirasi dari aplikasi favoritmu.</p></div>
+                <div class="feature-item fade-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feature-icon"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg><h3>Animasi Halus</h3><p>Interaksi yang hidup dengan animasi dua arah yang responsif saat scroll.</p></div>
+                <div class="feature-item fade-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feature-icon"><path d="M17 17V9.5a2.5 2.5 0 0 0-5 0v5a2.5 2.5 0 0 1-5 0V7.5a2.5 2.5 0 0 0-5 0v10a2 2 0 0 0 2 2h.75a2 2 0 0 0 2-2v-1.125"></path></svg><h3>Kustomisasi Tema</h3><p>Pilih antara mode terang atau gelap untuk kenyamanan visual Anda.</p></div>
+            </div>
+        </section>
+
+        <section class="skills-section" id="skills">
+            <h2 class="section-title slide-up">Keahlian Saya</h2>
+            <div class="skills-grid">
+                <div class="skill-item fade-in"><div class="skill-info"><h4>HTML & CSS</h4><span>95%</span></div><div class="progress-bar"><div class="progress" data-progress="95"></div></div></div>
+                <div class="skill-item fade-in"><div class="skill-info"><h4>JavaScript</h4><span>90%</span></div><div class="progress-bar"><div class="progress" data-progress="90"></div></div></div>
+                <div class="skill-item fade-in"><div class="skill-info"><h4>React.js / Next.js</h4><span>80%</span></div><div class="progress-bar"><div class="progress" data-progress="80"></div></div></div>
+                <div class="skill-item fade-in"><div class="skill-info"><h4>Node.js</h4><span>75%</span></div><div class="progress-bar"><div class="progress" data-progress="75"></div></div></div>
+            </div>
+        </section>
+
+        <section class="banner-section fade-in">
+            <div class="banner-card">
+                <div class="banner-overlay"></div>
+                <div class="banner-content">
+                    <h3>Buat Ruang Khusus Komunitasmu</h3>
+                    <p>Dengan server pribadi, kamu bisa membuat ruang eksklusif untuk grup game, teman sekolah, atau komunitas global.</p>
+                    <button class="btn btn-light">Pelajari Server</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="websites-section" id="websites">
+            <h2 class="section-title slide-up">Proyek Kami</h2>
+            <div class="website-grid">
+                <a href="#" class="website-card fade-in" data-title="Website Sewa PC" data-image="https://i.imgur.com/your-image-1.png" data-description="Ini adalah website canggih untuk menyewa PC gaming dengan sistem booking online. Dibuat dengan teknologi A, B, dan C." data-link="https://link-website-sewa-pc.com">
+                    <div class="website-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></div>
+                    <div class="website-info"><h4>Website Sewa PC</h4><p>Sewa PC spek dewa untuk kebutuhan gaming dan produktivitas.</p></div>
+                </a>
+                <a href="#" class="website-card fade-in" data-title="Toko Online XyGame" data-image="https://i.imgur.com/your-image-2.png" data-description="Platform e-commerce untuk menjual merchandise eksklusif XyGame. Dilengkapi fitur keranjang belanja dan pembayaran." data-link="https://link-toko-online.com">
+                    <div class="website-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></div>
+                    <div class="website-info"><h4>Toko Online XyGame</h4><p>Dapatkan merchandise, item game, dan aksesoris eksklusif.</p></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="testimonial-section" id="testimonials">
+            <h2 class="section-title slide-up">Apa Kata Mereka</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-slides">
+                    <div class="testimonial-slide"><img src="https://i.pravatar.cc/150?img=1" alt="Avatar Klien 1" class="testimonial-avatar"><blockquote><p>"Kerja sama yang luar biasa! Website yang dibuat tidak hanya cepat tapi juga punya desain yang sangat modern. Sangat direkomendasikan!"</p></blockquote><cite class="testimonial-author">Andi Pratama</cite><span class="testimonial-title">CEO, Startup Maju</span></div>
+                    <div class="testimonial-slide"><img src="https://i.pravatar.cc/150?img=2" alt="Avatar Klien 2" class="testimonial-avatar"><blockquote><p>"Prosesnya sangat cepat dan komunikatif. Semua ide saya bisa diwujudkan dengan baik, bahkan lebih baik dari ekspektasi awal."</p></blockquote><cite class="testimonial-author">Citra Lestari</cite><span class="testimonial-title">Manajer Proyek</span></div>
+                    <div class="testimonial-slide"><img src="https://i.pravatar.cc/150?img=3" alt="Avatar Klien 3" class="testimonial-avatar"><blockquote><p>"Desainnya benar-benar menonjol. Fitur-fitur interaktif yang ditambahkan membuat website kami terasa sangat hidup. Terima kasih!"</p></blockquote><cite class="testimonial-author">Budi Santoso</cite><span class="testimonial-title">Rekan Kerja</span></div>
+                </div>
+                <button class="slider-nav prev">&lt;</button>
+                <button class="slider-nav next">&gt;</button>
+                <div class="slider-dots"></div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2 class="section-title slide-up">Hubungi Kami</h2>
+            <p class="fade-in">Punya pertanyaan atau ingin tahu lebih banyak? Jangan ragu untuk menghubungi kami!</p>
+            <form class="contact-form fade-in" id="contactForm">
+                <div class="form-group"><input type="text" id="formName" placeholder="Nama Anda" required></div>
+                <div class="form-group"><input type="email" id="formEmail" placeholder="Email Anda" required><small class="error-message"></small></div>
+                <div class="form-group"><textarea id="formMessage" placeholder="Pesan Anda" required></textarea></div>
+                <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                <div id="formStatus"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span>Tersedia untuk Proyek Baru</span>
+        </div>
+        <p>&copy; 2025 XyGame. Terinspirasi dari desain Discord.</p>
+        <div class="social-links">
+            <a href="#" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="#" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoiPsn="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+            <a href="#" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8.5V15.5a4 4 0 1 1-4-4V2.5A6.5 6.5 0 1 0 18.5 9"></path></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <a href="#hero" class="back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </a>
+
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+            <img src="" alt="Project Image" id="modalImage">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <a href="#" id="modalLink" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Kunjungi Situs</a>
+        </div>
+    </div>
+</body>
+</html>
